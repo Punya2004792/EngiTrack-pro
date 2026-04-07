@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EngiTrack Pro</title>
+
+<link rel="stylesheet" href="style.css">
+
+<!-- Chart -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- LOGIN -->
+<div id="loginPage" class="card center">
+    <h2>Welcome 👋</h2>
+    <input id="name" placeholder="Enter your name">
+    <input type="file" id="photo">
+    <button onclick="login()">Start</button>
+</div>
+
+<!-- APP -->
+<div id="appPage" style="display:none;">
+
+    <div class="profile">
+        <img id="profilePic">
+        <h2 id="userName"></h2>
+    </div>
+
+    <h1>📚 EngiTrack</h1>
+    <p id="greeting"></p>
+
+    <!-- TASK -->
+    <div class="card">
+        <input id="taskInput" placeholder="Task">
+        <input id="subjectInput" placeholder="Subject">
+        <button onclick="addTask()">Add Task</button>
+    </div>
+
+    <!-- TIMER -->
+    <div class="card">
+        <button onclick="startTimer()">Start Study</button>
+        <button onclick="stopTimer()">Stop Study</button>
+        <p id="timer">Time: 0 min</p>
+    </div>
+
+    <!-- TASK LIST -->
+    <div class="card">
+        <ul id="taskList"></ul>
+    </div>
+
+    <!-- ANALYTICS -->
+    <div class="card">
+        <canvas id="chart"></canvas>
+        <canvas id="weeklyChart"></canvas>
+        <p id="stats"></p>
+    </div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
